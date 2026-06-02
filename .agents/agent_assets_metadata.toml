@@ -1,0 +1,62 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "zUJYkjmU4sq-we7LtkizK"
+uri = "file://artifacts/manthan-infracare/public/images/hero-bg.png"
+type = "image"
+title = "Cityscape with cranes glowing"
+
+[[generated]]
+id = "D3VtqnFttIm-irrAgbTQo"
+uri = "file://artifacts/manthan-infracare/public/images/stats-bg.png"
+type = "image"
+title = "Subtle construction texture"
+
+[[generated]]
+id = "XL718-tQ92nrZFu9M8M-c"
+uri = "file://artifacts/manthan-infracare/public/images/about-snippet.png"
+type = "image"
+title = "Building under construction"
+
+[[generated]]
+id = "cPh6Lrbwcfh1GT18VW-0h"
+uri = "file://artifacts/manthan-infracare/public/images/project-res-1.png"
+type = "image"
+title = "Residential complex exterior"
+
+[[generated]]
+id = "cIaAjGDLqJcy8gBWkcJ1G"
+uri = "file://artifacts/manthan-infracare/public/images/project-com-1.png"
+type = "image"
+title = "Commercial office building"
+
+[[generated]]
+id = "Z0R7LQ8Zvzww80ekC5zpc"
+uri = "file://artifacts/manthan-infracare/public/images/project-ind-1.png"
+type = "image"
+title = "Industrial warehouse"
+
+[[generated]]
+id = "xZfGMF79fu4BZTrHZd4Dy"
+uri = "file://artifacts/manthan-infracare/public/images/about-hero.png"
+type = "image"
+title = "Cinematic construction image"
+
+[[generated]]
+id = "9Pm4ylT2uF9EdcOVjHi4-"
+uri = "file://artifacts/manthan-infracare/public/images/founder.png"
+type = "image"
+title = "Professional founder headshot"
+
+[[generated]]
+id = "2D2bGB3-sO1a0bLdPEN6z"
+uri = "file://artifacts/manthan-infracare/public/images/why-us.png"
+type = "image"
+title = "Infrastructure blueprint"
+
+[[generated]]
+id = "bFGrq7E8K2f9HVhx0ggyP"
+uri = "file://artifacts/manthan-infracare/public/images/project-ren-1.png"
+type = "image"
+title = "Renovation before after"
